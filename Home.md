@@ -1,5 +1,3 @@
-Welcome to the GestionDeProjetsL3MIAGE wiki!
-
 Vous devez avoir un serveur local pour lancer le jeu.
 
 Pour se déplacer dans le menu principal du jeu:
