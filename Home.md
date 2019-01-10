@@ -1,10 +1,11 @@
 Vous devez avoir un serveur local pour lancer le jeu.
 
-Pour se déplacer dans le menu principal du jeu:
-z,s pour monter et descendre
-d pour valider son choix
+Touches :
+Z : Avancer / Monter dans les menus
+S : Descendre dans les menus
+Q : Tourner à gauche
+D : Tourner à droite 
+espace: Valider dans le menu / Tirer 
 
-En jeu:
-z pour avancer
-q,d pour tourner
-
+Le jeu est disponible à l'adresse suivante:
+optline.tk/AsteroWorld/game.html
